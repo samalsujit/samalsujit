@@ -237,3 +237,112 @@ Jeddah, Saudi Arabia
 [GitHub](https://github.com/samalsujit) · [LinkedIn](https://www.linkedin.com/in/sujit-kumar-samal)
 
 </div>
+
+<hr/>
+
+<h2 align="center">03 / THE OPERATIONS ENGINEERING LAB</h2>
+
+<p align="center">
+  <i>Practical technology solutions for real-world operational challenges.</i>
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>01. EXPIRY INTELLIGENCE</h3>
+
+<a href="https://github.com/samalsujit/expiry-dashboard">
+<strong>Expiry Removal Dashboard ↗</strong>
+</a>
+
+A project focused on expiry monitoring and inventory visibility, supporting better stock control and operational follow-up.
+
+<br/><br/>
+
+<strong>Technology & Focus</strong>
+
+<code>Python</code>
+<code>Inventory Analytics</code>
+<code>Automation</code>
+
+<br/><br/>
+
+<a href="https://github.com/samalsujit/expiry-dashboard">
+Explore Repository →
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>02. INVENTORY CONTROL</h3>
+
+<a href="https://github.com/samalsujit/INVENTORY-MANAGEMENT">
+<strong>Inventory Management System ↗</strong>
+</a>
+
+A practical project focused on inventory monitoring, stock movements and discrepancy management.
+
+<br/><br/>
+
+<strong>Technology & Focus</strong>
+
+<code>JavaScript</code>
+<code>HTML</code>
+<code>CSS</code>
+
+<br/><br/>
+
+<a href="https://github.com/samalsujit/INVENTORY-MANAGEMENT">
+Explore Repository →
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>03. CUSTOMER EXPERIENCE</h3>
+
+<strong>Defect & RCA Analytics</strong>
+
+An internal initiative focused on complaint attribution, repeat customer analysis, store-level defect trends and root cause monitoring.
+
+<br/><br/>
+
+<code>RCA</code>
+<code>Customer Experience</code>
+<code>Analytics</code>
+
+<br/><br/>
+
+<em>Private project. Not publicly accessible.</em>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>04. STORE OPERATIONS</h3>
+
+<strong>Daily Store Task Monitoring</strong>
+
+An operational workflow initiative covering shift-wise task completion, missed tasks, audit tracking and team accountability.
+
+<br/><br/>
+
+<code>Google Apps Script</code>
+<code>JavaScript</code>
+<code>Google Sheets</code>
+
+<br/><br/>
+
+<em>Project showcase coming soon.</em>
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <strong>More operational intelligence projects are in development.</strong>
+</p>
+
+<hr/>
