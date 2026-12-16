@@ -1,52 +1,415 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#071827"/>
-      <stop offset="1" stop-color="#123B43"/>
-    </linearGradient>
-    <linearGradient id="green" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#86EFAC"/>
-      <stop offset="1" stop-color="#10B981"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#A7F3D0" stroke-opacity=".09"/>
-    </pattern>
-  </defs>
+<!-- ================================================== -->
+<!-- SUJIT KUMAR SAMAL | EXECUTIVE GITHUB PORTFOLIO      -->
+<!-- ================================================== -->
 
-  <rect width="1600" height="420" rx="24" fill="url(#bg)"/>
-  <rect width="1600" height="420" rx="24" fill="url(#grid)"/>
+<div align="center">
 
-  <path d="M0 340 L500 190 L820 420 H0Z" fill="#10B981" opacity=".09"/>
-  <path d="M1160 0 L1600 0 L1600 420 L1450 420Z" fill="#10B981" opacity=".13"/>
-  <path d="M0 16 H1600" stroke="url(#green)" stroke-width="5"/>
+<img src="./assets/banner.svg" width="100%" alt="Sujit Kumar Samal - Operations Leadership"/>
 
-  <circle cx="125" cy="205" r="86" fill="#0B2731" stroke="#34D399" stroke-width="4"/>
-  <circle cx="125" cy="205" r="72" fill="none" stroke="#A7F3D0" stroke-opacity=".5" stroke-width="1.5"/>
-  <text x="125" y="218" text-anchor="middle" font-family="Arial,sans-serif" font-size="46" font-weight="bold" fill="#D1FAE5">SKS</text>
+<br/>
 
-  <text x="255" y="165" font-family="Arial,sans-serif" font-size="57" font-weight="bold" fill="#FFFFFF">SUJIT KUMAR SAMAL</text>
-  <rect x="258" y="190" width="105" height="5" rx="2" fill="url(#green)"/>
+<a href="https://www.linkedin.com/in/sujit-kumar-samal">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:samalsuziet@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact-10B981?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/samalsujit">
+<img src="https://img.shields.io/badge/GITHUB-Portfolio-181717?style=for-the-badge&logo=github"/>
+</a>
 
-  <text x="258" y="242" font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#86EFAC">OPERATIONS LEADERSHIP</text>
-  <text x="258" y="280" font-family="Arial,sans-serif" font-size="22" fill="#E2E8F0">Systems Thinking  |  Automation  |  Analytics</text>
-  <text x="258" y="330" font-family="Arial,sans-serif" font-size="19" fill="#CBD5E1">Turning operational complexity into measurable performance.</text>
+**OPERATIONS LEADERSHIP × SYSTEMS THINKING × AUTOMATION**
 
-  <g transform="translate(1170 145)" fill="none" stroke="#86EFAC" stroke-width="3">
-    <rect x="0" y="0" width="75" height="75" rx="15"/>
-    <path d="M18 51V34H29V51 M34 51V21H45V51 M50 51V12H61V51"/>
-    <rect x="95" y="0" width="75" height="75" rx="15"/>
-    <path d="M111 48L132 25L146 36L158 17"/>
-    <path d="M147 17H158V28"/>
-    <rect x="190" y="0" width="75" height="75" rx="15"/>
-    <circle cx="227" cy="37" r="19"/>
-    <path d="M227 9V17 M227 57V65 M199 37H207 M247 37H255"/>
-  </g>
+Jeddah, Saudi Arabia
 
-  <text x="1208" y="254" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#E2E8F0">OPERATIONS</text>
-  <text x="1355" y="254" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#E2E8F0">ANALYTICS</text>
-  <text x="1497" y="254" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#E2E8F0">SYSTEMS</text>
+</div>
 
-  <text x="1208" y="315" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#A7F3D0">JEDDAH</text>
-  <text x="1355" y="315" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#A7F3D0">SAUDI ARABIA</text>
-</svg>
+---
+
+<h2 align="center">01 / EXECUTIVE PROFILE</h2>
+
+### Operations Leadership meets Technology
+
+I am an operations professional with **10+ years of experience across retail and business operations**, currently working in Dark Store Operations at noon, Saudi Arabia.
+
+My professional focus is at the intersection of operations management, process improvement, data intelligence and automation.
+
+I enjoy identifying operational gaps, developing practical control mechanisms, improving inventory accuracy, monitoring productivity and transforming manual reporting processes into automated systems.
+
+I believe technology should solve real business problems, not create unnecessary complexity.
+
+> **My operating philosophy**
+>
+> Measure what matters. Understand the root cause. Improve the process. Automate what can be automated. Build systems that people actually use.
+
+---
+
+<h2 align="center">02 / CORE OPERATIONAL EXPERTISE</h2>
+
+<table>
+<tr>
+<th>Business Domain</th>
+<th>Areas of Focus</th>
+</tr>
+<tr>
+<td><strong>Retail & Dark Store Operations</strong></td>
+<td>Store performance, pick-pack-dispatch operations and daily execution</td>
+</tr>
+<tr>
+<td><strong>Inventory Intelligence</strong></td>
+<td>Stock accuracy, inventory adjustments, expiry and disposal monitoring</td>
+</tr>
+<tr>
+<td><strong>Operational Excellence</strong></td>
+<td>SOPs, process mapping, defect analysis and root cause analysis</td>
+</tr>
+<tr>
+<td><strong>Workforce Management</strong></td>
+<td>Manpower planning, shift productivity and team accountability</td>
+</tr>
+<tr>
+<td><strong>Performance Management</strong></td>
+<td>KPI monitoring, P95, productivity and SLA performance</td>
+</tr>
+<tr>
+<td><strong>Customer Experience</strong></td>
+<td>Complaint attribution, defect trends and RCA</td>
+</tr>
+<tr>
+<td><strong>Business Reporting</strong></td>
+<td>MIS automation, operational dashboards and reporting</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">03 / THE OPERATIONS ENGINEERING LAB</h2>
+
+<p align="center">
+<i>Practical technology solutions for real-world operational challenges.</i>
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>01. EXPIRY INTELLIGENCE</h3>
+
+<a href="https://github.com/samalsujit/expiry-dashboard">
+<strong>Expiry Removal Dashboard ↗</strong>
+</a>
+
+A project focused on expiry monitoring and inventory visibility, supporting better stock control and operational follow-up.
+
+<br/><br/>
+
+<strong>Technology & Focus</strong>
+
+<code>Python</code>
+<code>Inventory Analytics</code>
+<code>Automation</code>
+
+<br/><br/>
+
+<a href="https://github.com/samalsujit/expiry-dashboard">EXPLORE PROJECT →</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>02. INVENTORY CONTROL</h3>
+
+<a href="https://github.com/samalsujit/INVENTORY-MANAGEMENT">
+<strong>Inventory Management System ↗</strong>
+</a>
+
+A practical project focused on inventory monitoring, stock movements and discrepancy management.
+
+<br/><br/>
+
+<strong>Technology & Focus</strong>
+
+<code>JavaScript</code>
+<code>HTML</code>
+<code>CSS</code>
+
+<br/><br/>
+
+<a href="https://github.com/samalsujit/INVENTORY-MANAGEMENT">EXPLORE PROJECT →</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>03. CUSTOMER EXPERIENCE</h3>
+
+<strong>Defect & RCA Analytics</strong>
+
+An internal initiative focused on complaint attribution, repeat customer analysis, store-level defect trends and root cause monitoring.
+
+<br/><br/>
+
+<code>RCA</code>
+<code>Customer Experience</code>
+<code>Analytics</code>
+
+<br/><br/>
+
+<em>Private project. Not publicly accessible.</em>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>04. STORE OPERATIONS</h3>
+
+<strong>Daily Store Task Monitoring</strong>
+
+A workflow initiative covering shift-wise task completion, missed tasks, operational audits and team accountability.
+
+<br/><br/>
+
+<code>Google Apps Script</code>
+<code>JavaScript</code>
+<code>Google Sheets</code>
+
+<br/><br/>
+
+<em>Portfolio documentation in progress.</em>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>05. PRODUCTIVITY INTELLIGENCE</h3>
+
+<strong>Warehouse Performance Monitoring</strong>
+
+An operational analytics initiative covering accepting, picking, packaging, P95 and productivity monitoring.
+
+<br/><br/>
+
+<code>KPI Analytics</code>
+<code>Google Sheets</code>
+<code>Automation</code>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>06. OPERATIONS AUTOMATION</h3>
+
+<strong>Reporting & Workflow Automation</strong>
+
+Practical automation initiatives designed to reduce repetitive reporting and improve operational visibility.
+
+<br/><br/>
+
+<code>Python</code>
+<code>Google Apps Script</code>
+<code>JavaScript</code>
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">04 / TECHNOLOGY & AUTOMATION STACK</h2>
+
+<p align="center">
+<i>Tools and technologies used to develop practical operational solutions.</i>
+</p>
+
+<h3>Programming & Automation</h3>
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+</p>
+
+<h3>Data & Business Reporting</h3>
+
+<p>
+<img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+</p>
+
+<h3>Web Technologies</h3>
+
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
+
+<h3>Operational & Analytical Expertise</h3>
+
+<p>
+<img src="https://img.shields.io/badge/Inventory_Control-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/KPI_Management-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Root_Cause_Analysis-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Process_Mapping-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/SLA_Monitoring-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Workflow_Automation-0F766E?style=flat-square"/>
+</p>
+
+---
+
+<h2 align="center">05 / PROFESSIONAL JOURNEY</h2>
+
+<p align="center">
+<i>10+ years of experience across retail, business operations and operational management.</i>
+</p>
+
+<table>
+<tr>
+<th>Period</th>
+<th>Professional Experience</th>
+<th>Location</th>
+</tr>
+
+<tr>
+<td><strong>Apr 2026 – Present</strong></td>
+<td>
+<strong>Operations Team Lead</strong><br/>
+Dark Store Operations · noon
+</td>
+<td>Jeddah, Saudi Arabia</td>
+</tr>
+
+<tr>
+<td><strong>Previous 10 years</strong></td>
+<td>
+<strong>Retail & Business Operations</strong><br/>
+Operations management, retail execution, team management, process development and business operations.
+</td>
+<td>India</td>
+</tr>
+</table>
+
+### Academic Foundation
+
+| Qualification | Field |
+|:--|:--|
+| PGDM | Post Graduate Diploma in Management |
+| BBA | Bachelor of Business Administration |
+
+### Professional Development Focus
+
+- Operational excellence
+- Data-driven decision making
+- Business process improvement
+- Workflow automation
+- Inventory and supply chain management
+
+---
+
+<h2 align="center">06 / GITHUB ANALYTICS</h2>
+
+<p align="center">
+<i>Public development activity and repository insights.</i>
+</p>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=samalsujit&show_icons=true&hide_border=true&bg_color=0D1726&title_color=34D399&icon_color=34D399&text_color=E2E8F0&rank_icon=github" alt="GitHub Statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samalsujit&layout=compact&hide_border=true&bg_color=0D1726&title_color=34D399&text_color=E2E8F0&langs_count=6" alt="Most Used Languages"/>
+
+<br/><br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=samalsujit&hide_border=true&background=0D1726&ring=34D399&fire=34D399&currStreakLabel=34D399&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub Contribution Streak"/>
+
+<br/><br/>
+
+<a href="https://github.com/samalsujit?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-10B981?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<h2 align="center">07 / CURRENTLY BUILDING & EXPLORING</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>OPERATIONS INTELLIGENCE</h3>
+
+- Dark store control towers
+- Inventory health monitoring
+- Productivity analytics
+- P95 performance tracking
+- Store-level KPI systems
+- Customer experience analytics
+
+</td>
+<td width="50%" valign="top">
+
+<h3>TECHNOLOGY DEVELOPMENT</h3>
+
+- Python automation
+- Advanced Google Apps Script
+- Data-driven dashboards
+- Workflow optimization
+- Scalable reporting systems
+- Operational analytics
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">08 / PROFESSIONAL PRINCIPLES</h2>
+
+<div align="center">
+
+| PRINCIPLE | APPROACH |
+|:---|:---|
+| OWNERSHIP | Take responsibility for operational outcomes |
+| SIMPLICITY | Build processes that teams can execute |
+| VISIBILITY | Make performance measurable |
+| ACCOUNTABILITY | Establish clear ownership |
+| IMPROVEMENT | Solve root causes, not just symptoms |
+| SCALABILITY | Build systems that grow with the business |
+
+</div>
+
+---
+
+<h2 align="center">09 / LET'S CONNECT</h2>
+
+<p align="center">
+I enjoy connecting with professionals working across operations,
+supply chain, technology, automation and business transformation.
+</p>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/sujit-kumar-samal">
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:samalsuziet@gmail.com">
+<img src="https://img.shields.io/badge/SEND_AN_EMAIL-10B981?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/samalsujit">
+<img src="https://img.shields.io/badge/EXPLORE_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### BUILD SYSTEMS. IMPROVE OPERATIONS. CREATE IMPACT.
+
+**Operations Leadership × Technology × Continuous Improvement**
+
+Jeddah, Saudi Arabia
+
+</div>
