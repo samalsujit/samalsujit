@@ -1,4 +1,10 @@
 
+
+<div align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Sujit Kumar Samal - Operations Leadership"/>
+</div>
+
+
 <div align="center">
 
 # SUJIT KUMAR SAMAL
