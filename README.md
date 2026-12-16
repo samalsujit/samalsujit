@@ -1,13 +1,26 @@
-
+<!-- ================================================== -->
+<!-- SUJIT KUMAR SAMAL | EXECUTIVE GITHUB PORTFOLIO      -->
+<!-- ================================================== -->
 
 <div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Sujit Kumar Samal - Operations Leadership"/>
-</div>
-<div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sujit-kumar-samal)
-[![Email](https://img.shields.io/badge/Email-Contact-16A34A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samalsuziet@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/samalsujit)
+<img src="./assets/banner.svg" width="100%" alt="Sujit Kumar Samal - Operations Leadership"/>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/sujit-kumar-samal">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:samalsuziet@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact-10B981?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/samalsujit">
+<img src="https://img.shields.io/badge/GITHUB-Portfolio-181717?style=for-the-badge&logo=github"/>
+</a>
+
+**OPERATIONS LEADERSHIP × SYSTEMS ENGINEERING × AUTOMATION**
+
+Jeddah, Saudi Arabia · Six Sigma Green Belt (SSGB) · Transferable Iqama
 
 </div>
 
@@ -17,232 +30,62 @@
 
 ### Operations Leadership meets Technology
 
-I am an operations professional with **10+ years of experience across retail and business operations**, currently working in Dark Store Operations at noon, Saudi Arabia.
+I am an operations leader with **10+ years of experience managing large, multi-site service, retail, and dark store fulfillment operations** across Saudi Arabia and India — including full ownership of operational systems for a **250+ site, 6-city, 700+ person workforce**.
 
-My focus is on connecting business operations with technology to create better visibility, stronger process controls and measurable operational improvements.
-
-I work across:
-
-- **Operations Management:** Dark store operations, retail execution and service performance.
-- **Inventory Intelligence:** Stock accuracy, adjustments, expiry and disposal monitoring.
-- **Process Excellence:** SOPs, process mapping, defect analysis and root cause analysis.
-- **Performance Analytics:** Operational KPIs, P95, productivity and SLA monitoring.
-- **Automation:** Google Apps Script, Python and automated reporting systems.
-
-### My approach
-
-> Understand the problem. Measure the gap. Build the solution. Monitor the result.
-
----
-
-<h2 align="center">02 / CORE EXPERTISE</h2>
-
-<div align="center">
-
-| OPERATIONS | TECHNOLOGY | BUSINESS |
-|:---:|:---:|:---:|
-| Dark Store Management | Python | KPI Management |
-| Inventory Control | JavaScript | Process Improvement |
-| Workforce Planning | Google Apps Script | Root Cause Analysis |
-| SLA Monitoring | Google Sheets | Business Reporting |
-| Quality & FSQ | HTML / CSS | Productivity |
-
-</div>
-
----
-
-
-<div align="center">
-
-# SUJIT KUMAR SAMAL
-
-### OPERATIONS LEADERSHIP  |  SYSTEMS THINKING  |  AUTOMATION
-
-**I build systems that make operations measurable, efficient and scalable.**
-
-Retail Operations • Supply Chain • Process Excellence • Business Analytics
-
-📍 Jeddah, Saudi Arabia
-
-[![GitHub](https://img.shields.io/badge/GitHub-samalsujit-181717?style=for-the-badge&logo=github)](https://github.com/samalsujit)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sujit-kumar-samal)
-
-</div>
-
----
-
-# 01 / EXECUTIVE PROFILE
-
-I am an operations professional with **10+ years of experience across retail and business operations**, currently working in Dark Store Operations at noon, Saudi Arabia.
-
-My professional focus is at the intersection of **operations management, process improvement, data intelligence and automation**.
-
-I work on identifying operational gaps, developing practical control mechanisms, improving inventory accuracy, monitoring productivity and transforming manual reporting processes into automated systems.
-
-I believe technology should solve real business problems, not create unnecessary complexity.
+Combining physical supply chain execution and **Six Sigma Green Belt** root-cause discipline with software development (**Python, Streamlit, Pandas, Plotly, SQLite, Google Apps Script, Power BI**), I build enterprise control towers, automated reporting pipelines, and data-driven dashboards that turn operational complexity into measurable SLA performance.
 
 > **My operating philosophy**
 >
-> Measure what matters. Understand the root cause. Improve the process. Automate what can be automated. Build systems that people actually use.
+> Measure what matters. Understand the root cause. Improve the process. Automate what can be automated. Build systems that floor teams actually use.
 
 ---
 
-# 02 / OPERATIONAL EXPERTISE
+<h2 align="center">02 / QUANTIFIED IMPACT &amp; CORE EXPERTISE</h2>
 
-| Business Domain | Areas of Focus |
-|:--|:--|
-| Retail & Dark Store Operations | Store performance, pick-pack-dispatch operations |
-| Inventory Management | Stock accuracy, adjustments, expiry and disposal |
-| Operational Excellence | SOPs, process mapping, continuous improvement |
-| Workforce Management | Manpower planning, shift productivity and accountability |
-| Performance Management | KPI monitoring, P95, SLA and productivity |
-| Customer Experience | Defect analysis, complaint attribution and RCA |
-| Business Reporting | MIS automation, operational dashboards and reporting |
-
----
-
-# 03 / THE OPERATIONS ENGINEERING LAB
-
-A practical collection of technology projects focused on solving operational challenges.
-
-### 01. EXPIRY & INVENTORY HEALTH
-
-**Expiry Removal Dashboard**
-
-Repository: [expiry-dashboard](https://github.com/samalsujit/expiry-dashboard)
-
-A project focused on expiry monitoring and inventory visibility, supporting better stock control and operational follow-up.
-
-`Python` `Inventory Analytics` `Automation`
-
----
-
-### 02. INVENTORY CONTROL
-
-**Inventory Management System**
-
-Repository: [INVENTORY-MANAGEMENT](https://github.com/samalsujit/INVENTORY-MANAGEMENT)
-
-A practical inventory management project focused on monitoring inventory movements, identifying discrepancies and supporting stock control.
-
-`JavaScript` `HTML` `CSS` `Inventory Management`
-
----
-
-### 03. CUSTOMER EXPERIENCE & DEFECT INTELLIGENCE
-
-**West Defects RCA Dashboard**
-
-Repository: Private project
-
-An operational analytics initiative focused on customer complaints, defect attribution, root cause analysis, store-level performance and evidence tracking.
-
-`RCA` `Customer Experience` `Operations Analytics`
+<table>
+<tr>
+<th>Domain</th>
+<th>System / Intervention</th>
+<th>Verified Outcome</th>
+</tr>
+<tr>
+<td><strong>Multi-Site Scale</strong></td>
+<td>Architected SOPs, workforce rosters, &amp; reliever pools from zero</td>
+<td><strong>250+ sites · 6 cities · 700+ staff · 99% fill rate</strong></td>
+</tr>
+<tr>
+<td><strong>Defect &amp; Claim Reduction</strong></td>
+<td>Structured Root Cause Analysis (RCA) &amp; pre-handover protocols</td>
+<td><strong>67% reduction</strong> in damage claims (1.2 → 0.4 per 1,000)</td>
+</tr>
+<tr>
+<td><strong>Workforce Integrity</strong></td>
+<td>Geo-verified app check-ins enabling automated client invoicing</td>
+<td><strong>82% → 99% data accuracy &amp; compliance</strong></td>
+</tr>
+<tr>
+<td><strong>MIS &amp; Reporting Automation</strong></td>
+<td>Python &amp; Google Apps Script multi-node data ingestion pipelines</td>
+<td><strong>~12 hrs/week saved · 100% on-time delivery</strong></td>
+</tr>
+<tr>
+<td><strong>Throughput Engineering</strong></td>
+<td>Process mapping &amp; time-motion analysis across top 20 sites</td>
+<td><strong>9 min → 4 min</strong> peak wait time reduction</td>
+</tr>
+<tr>
+<td><strong>Customer Experience</strong></td>
+<td>Data-backed service quality &amp; Tableau/Power BI governance</td>
+<td><strong>+25% customer retention</strong></td>
+</tr>
+</table>
 
 ---
-
-### 04. STORE OPERATIONS MANAGEMENT
-
-**Daily Store Task Monitoring**
-
-A workflow concept for shift-wise task completion, missed-task monitoring, operational audits and team accountability.
-
-`Google Apps Script` `JavaScript` `Google Sheets`
-
----
-
-### 05. OPERATIONAL PERFORMANCE INTELLIGENCE
-
-**Warehouse Productivity & KPI Monitoring**
-
-A reporting initiative focused on operational speed, accepting time, picking time, packaging time, P95 and productivity monitoring.
-
-`Google Apps Script` `Google Sheets` `Data Analytics`
-
----
-
-# 04 / TECHNOLOGY TOOLKIT
-
-<div align="center">
-
-### PROGRAMMING & AUTOMATION
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white)
-
-### DATA & REPORTING
-
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-### WEB TECHNOLOGIES
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-</div>
-
----
-
-# 05 / PROFESSIONAL JOURNEY
-
-| Period | Professional Experience | Location |
-|:--|:--|:--|
-| Apr 2026 – Present | **Operations Team Lead – Dark Store Operations, noon** | Jeddah, Saudi Arabia |
-| Previous 10 years | Retail Operations & Business Operations | India |
-
-**Professional foundation**
-
-- PGDM – Post Graduate Diploma in Management
-- BBA – Bachelor of Business Administration
-
----
-
-# 06 / WHAT I AM BUILDING
-
-My continuous areas of development:
-
-- Automated operational control towers.
-- Inventory intelligence and stock accuracy systems.
-- Customer experience and defect analytics.
-- Productivity and manpower performance dashboards.
-- Scalable reporting and workflow automation.
-- Data-driven process improvement.
-
----
-
-# 07 / PROFESSIONAL PRINCIPLES
-
-| Principle | Approach |
-|:--|:--|
-| Ownership | Take responsibility for operational outcomes |
-| Simplicity | Build processes that are easy to execute |
-| Visibility | Make performance measurable |
-| Accountability | Establish clear ownership at every level |
-| Improvement | Solve root causes instead of symptoms |
-| Scalability | Build systems that grow with the business |
-
----
-
-<div align="center">
-
-## BUILD SYSTEMS. IMPROVE OPERATIONS. CREATE IMPACT.
-
-**Operations × Technology × Continuous Improvement**
-
-Jeddah, Saudi Arabia
-
-[GitHub](https://github.com/samalsujit) · [LinkedIn](https://www.linkedin.com/in/sujit-kumar-samal)
-
-</div>
-
-<hr/>
 
 <h2 align="center">03 / THE OPERATIONS ENGINEERING LAB</h2>
 
 <p align="center">
-  <i>Practical technology solutions for real-world operational challenges.</i>
+<i>Practical systems engineered for dark store fulfillment, inventory control, and multi-site operations.</i>
 </p>
 
 <table>
@@ -252,24 +95,18 @@ Jeddah, Saudi Arabia
 <h3>01. EXPIRY INTELLIGENCE</h3>
 
 <a href="https://github.com/samalsujit/expiry-dashboard">
-<strong>Expiry Removal Dashboard ↗</strong>
+<strong>Expiry Removal &amp; Inventory Health Dashboard ↗</strong>
 </a>
 
-A project focused on expiry monitoring and inventory visibility, supporting better stock control and operational follow-up.
+Enterprise-style Dark Store dashboard monitoring expiry removal, inventory health, forecasting, exceptions, and KPI performance with role-based authentication and BigQuery-ready architecture.
 
 <br/><br/>
 
-<strong>Technology & Focus</strong>
-
-<code>Python</code>
-<code>Inventory Analytics</code>
-<code>Automation</code>
+<code>Python</code> <code>Streamlit</code> <code>Pandas</code> <code>Plotly</code>
 
 <br/><br/>
 
-<a href="https://github.com/samalsujit/expiry-dashboard">
-Explore Repository →
-</a>
+<a href="https://github.com/samalsujit/expiry-dashboard">EXPLORE REPOSITORY →</a>
 
 </td>
 <td width="50%" valign="top">
@@ -280,68 +117,288 @@ Explore Repository →
 <strong>Inventory Management System ↗</strong>
 </a>
 
-A practical project focused on inventory monitoring, stock movements and discrepancy management.
+Operational web tool for real-time inventory monitoring, stock movements, adjustment audit logs, and store-level discrepancy governance.
 
 <br/><br/>
 
-<strong>Technology & Focus</strong>
-
-<code>JavaScript</code>
-<code>HTML</code>
-<code>CSS</code>
+<code>JavaScript</code> <code>HTML5</code> <code>CSS3</code>
 
 <br/><br/>
 
-<a href="https://github.com/samalsujit/INVENTORY-MANAGEMENT">
-Explore Repository →
-</a>
+<a href="https://github.com/samalsujit/INVENTORY-MANAGEMENT">EXPLORE REPOSITORY →</a>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-<h3>03. CUSTOMER EXPERIENCE</h3>
+<h3>03. CONTROL TOWER &amp; RCA</h3>
 
-<strong>Defect & RCA Analytics</strong>
+<strong>Dark Store Operations Control Tower</strong>
 
-An internal initiative focused on complaint attribution, repeat customer analysis, store-level defect trends and root cause monitoring.
-
-<br/><br/>
-
-<code>RCA</code>
-<code>Customer Experience</code>
-<code>Analytics</code>
+Configuration-driven control tower tracking Picker Acceptance Time, SKU-level Item Picking Time, Packing Time, P95 Order Fulfillment, Weekly Business Reviews (WBR), and structured RCA drill-downs.
 
 <br/><br/>
 
-<em>Private project. Not publicly accessible.</em>
+<code>Python</code> <code>Streamlit</code> <code>SQLite</code> <code>RCA</code>
+
+<br/><br/>
+
+<em>Sanitized open-source showcase in preparation.</em>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>04. STORE OPERATIONS</h3>
+<h3>04. CUSTOMER EXPERIENCE &amp; DEFECTS</h3>
 
-<strong>Daily Store Task Monitoring</strong>
+<strong>West Defects &amp; RCA Analytics (<code>west-defects-rca-dashboard</code>)</strong>
 
-An operational workflow initiative covering shift-wise task completion, missed tasks, audit tracking and team accountability.
-
-<br/><br/>
-
-<code>Google Apps Script</code>
-<code>JavaScript</code>
-<code>Google Sheets</code>
+Internal CX analytics initiative focused on complaint attribution, repeat-customer analysis, store-level defect trends, and root cause monitoring.
 
 <br/><br/>
 
-<em>Project showcase coming soon.</em>
+<code>RCA</code> <code>FSQ / FIFO</code> <code>Analytics</code>
+
+<br/><br/>
+
+<em>Private repository · Internal enterprise deployment.</em>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>05. MIS AUTOMATION ENGINE</h3>
+
+<strong>Operations Reporting Automation Engine</strong>
+
+Automated ETL pipelines ingesting, cleaning, and aggregating daily MIS data across multiple fulfillment nodes—eliminating manual overhead and saving ~12 hrs/week at 100% on-time delivery.
+
+<br/><br/>
+
+<code>Python</code> <code>Google Apps Script</code> <code>Google Sheets</code>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>06. GEO-VERIFIED WORKFORCE</h3>
+
+<strong>Geo-Verified Workforce Tracking System</strong>
+
+Automated field verification routines via app integrations, raising operational data integrity and compliance from 82% to 99% across 250+ active sites.
+
+<br/><br/>
+
+<code>Process Automation</code> <code>Workforce Governance</code> <code>KPIs</code>
 
 </td>
 </tr>
 </table>
 
+---
+
+<h2 align="center">04 / TECHNOLOGY &amp; ANALYTICS STACK</h2>
+
 <p align="center">
-  <strong>More operational intelligence projects are in development.</strong>
+<i>Tools used to build operational control towers, automated reporting pipelines, and BI dashboards.</i>
 </p>
 
-<hr/>
+<h3>Programming, Frameworks &amp; Databases</h3>
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+</p>
+
+<h3>BI, Reporting &amp; Workflow Tools</h3>
+
+<p>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
+
+<h3>Operational Excellence</h3>
+
+<p>
+<img src="https://img.shields.io/badge/Six_Sigma_Green_Belt-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Dark_Store_Fulfillment-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Root_Cause_Analysis-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/SLA_Governance-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/SOP_Architecture-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Workforce_Planning-0F766E?style=flat-square"/>
+</p>
+
+---
+
+<h2 align="center">05 / PROFESSIONAL JOURNEY</h2>
+
+<p align="center">
+<i>10+ years of experience across dark store fulfillment, multi-site service operations, and retail leadership.</i>
+</p>
+
+<table>
+<tr>
+<th>Period</th>
+<th>Role &amp; Organization</th>
+<th>Location</th>
+<th>Core Impact</th>
+</tr>
+<tr>
+<td><strong>Apr 2026 – Present</strong></td>
+<td><strong>Operations Team Lead, Dark Store Operations</strong><br/>noon</td>
+<td>Jeddah, Saudi Arabia</td>
+<td>Pick-pack-dispatch SLA governance, SKU &amp; P95 fulfillment dashboards, FSQ/FIFO audit systems</td>
+</tr>
+<tr>
+<td><strong>Jun 2025 – Mar 2026</strong></td>
+<td><strong>Operations Manager, Process &amp; Performance Deployment</strong><br/>ValetEZ Service Pvt Ltd</td>
+<td>Bengaluru, India</td>
+<td>Scaled ops from zero across 250+ sites / 6 cities / 700+ staff; cut claims 67%; 99% roster fill</td>
+</tr>
+<tr>
+<td><strong>Mar 2023 – May 2025</strong></td>
+<td><strong>Operations Manager</strong><br/>Humble Mobile Solution Pvt Ltd</td>
+<td>Bengaluru, India</td>
+<td>Led 20-member cross-city ops team; +25% customer retention; Tableau &amp; Power BI KPI suites</td>
+</tr>
+<tr>
+<td><strong>Jul 2021 – Mar 2023</strong></td>
+<td><strong>Operations Team Lead</strong><br/>Cars24 Service Pvt Ltd</td>
+<td>Bengaluru, India</td>
+<td>Built &amp; led 20-member ops team and end-to-end delivery logistics across Karnataka</td>
+</tr>
+<tr>
+<td><strong>2015 – 2020</strong></td>
+<td><strong>Retail &amp; Store Operations</strong><br/>Estee Lauder (Riddhi Siddhi) · Pioneer Mobile Pvt Ltd</td>
+<td>Bhubaneswar, India</td>
+<td>Store operations, inventory control, sales reporting, and multi-region dealer expansion</td>
+</tr>
+</table>
+
+### Certifications &amp; Academic Foundation
+
+| Credential | Issuing Body / Year |
+|:--|:--|
+| **Six Sigma Green Belt (SSGB)** | AIGPE (2024) |
+| **Business Analytics** | IIM / Coursera (2023) |
+| **Data Science with Python** | IBM / Coursera (2023) |
+| **PGDM** · Post Graduate Diploma in Management | Bhartiya Vidya Bhavan, India (2013–2015) |
+| **BBA** · Bachelor of Business Administration | University of Pune, India (2009–2013) |
+
+---
+
+<h2 align="center">06 / GITHUB ANALYTICS</h2>
+
+<p align="center">
+<i>Public development activity and repository insights.</i>
+</p>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=samalsujit&show_icons=true&hide_border=true&bg_color=0D1726&title_color=10B981&icon_color=10B981&text_color=E2E8F0&rank_icon=github" alt="GitHub Statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samalsujit&layout=compact&hide_border=true&bg_color=0D1726&title_color=10B981&text_color=E2E8F0&langs_count=6" alt="Most Used Languages"/>
+
+<br/><br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=samalsujit&hide_border=true&background=0D1726&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub Contribution Streak"/>
+
+<br/><br/>
+
+<a href="https://github.com/samalsujit?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-10B981?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<h2 align="center">07 / CURRENTLY BUILDING &amp; EXPLORING</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>OPERATIONS INTELLIGENCE</h3>
+
+- Dark store control towers &amp; WBR automation
+- Inventory health &amp; expiry forecasting
+- SKU-level picking &amp; P95 fulfillment analytics
+- FSQ / FIFO compliance &amp; accountability scoring
+- Multi-site SLA &amp; defect root cause systems
+
+</td>
+<td width="50%" valign="top">
+
+<h3>TECHNOLOGY DEVELOPMENT</h3>
+
+- Python + Streamlit enterprise control panels
+- BigQuery-ready operational data pipelines
+- Google Apps Script automated MIS engines
+- Power BI &amp; Tableau executive scorecards
+- Scalable workflow &amp; roster optimization
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">08 / OPERATING PRINCIPLES</h2>
+
+<div align="center">
+
+| PRINCIPLE | APPROACH |
+|:---|:---|
+| OWNERSHIP | Take full accountability for operational SLAs and P&amp;L outcomes |
+| SIMPLICITY | Design SOPs and dashboards floor teams can execute effortlessly |
+| VISIBILITY | Track Picker Acceptance, SKU Picking, Packing, and P95 in real time |
+| ROOT CAUSE | Fix systemic process gaps rather than treating surface symptoms |
+| AUTOMATION | Eliminate manual MIS overhead to free leadership for high-leverage work |
+| SCALABILITY | Engineer processor-driven systems that scale across 250+ sites |
+
+</div>
+
+---
+
+<h2 align="center">09 / LET'S CONNECT</h2>
+
+<p align="center">
+Open to connecting with leaders across dark store fulfillment, supply chain, operations excellence, and automation engineering.
+</p>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/sujit-kumar-samal">
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:samalsuziet@gmail.com">
+<img src="https://img.shields.io/badge/SEND_AN_EMAIL-10B981?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/samalsujit">
+<img src="https://img.shields.io/badge/EXPLORE_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### BUILD SYSTEMS. IMPROVE OPERATIONS. CREATE IMPACT.
+
+**Operations Leadership × Technology × Continuous Improvement**
+
+Jeddah, Saudi Arabia · Nationality: Indian · Transferable Iqama
+
+</div>
