@@ -11,8 +11,8 @@
 <a href="https://www.linkedin.com/in/sujit-kumar-samal">
 <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:samalsuziet@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Contact-10B981?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="mailto:samalsujit25@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact-0284C7?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://github.com/samalsujit">
 <img src="https://img.shields.io/badge/GITHUB-Portfolio-181717?style=for-the-badge&logo=github"/>
@@ -262,13 +262,12 @@ Operations analytics and Root Cause Analysis (RCA) platform for tracking custome
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=samalsujit&show_icons=true&hide_border=true&bg_color=0D1726&title_color=10B981&icon_color=10B981&text_color=E2E8F0&rank_icon=github" alt="GitHub Statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samalsujit&layout=compact&hide_border=true&bg_color=0D1726&title_color=10B981&text_color=E2E8F0&langs_count=6" alt="Most Used Languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=samalsujit&show_icons=true&hide_border=true&bg_color=0D1726&title_color=0284C7&icon_color=0284C7&text_color=E2E8F0&rank_icon=github" alt="GitHub Statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samalsujit&layout=compact&hide_border=true&bg_color=0D1726&title_color=0284C7&text_color=E2E8F0&langs_count=6" alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=samalsujit&hide_border=true&background=0D1726&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub Contribution Streak"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=samalsujit&hide_border=true&background=0D1726&stroke=1E293B&ring=0284C7&fire=0284C7&currStreakNum=FFFFFF&currStreakLabel=0284C7&sideNums=E2E8F0&sideLabels=94A3B8&dates=94A3B8" alt="GitHub Contribution Streak"/>
 
 <br/><br/>
 
@@ -281,7 +280,7 @@ Operations analytics and Root Cause Analysis (RCA) platform for tracking custome
 <br/><br/>
 
 <a href="https://github.com/samalsujit?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-10B981?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0284C7?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -348,8 +347,8 @@ Open to connecting with leaders across dark store fulfillment, supply chain, ope
 <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:samalsuziet@gmail.com">
-<img src="https://img.shields.io/badge/SEND_AN_EMAIL-10B981?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="mailto:samalsujit25@gmail.com">
+<img src="https://img.shields.io/badge/SEND_AN_EMAIL-0284C7?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/samalsujit">
