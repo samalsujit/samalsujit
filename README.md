@@ -3,7 +3,6 @@
 <div align="center">
   <img src="./assets/banner.svg" width="100%" alt="Sujit Kumar Samal - Operations Leadership"/>
 </div>
-
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sujit-kumar-samal)
