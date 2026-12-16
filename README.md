@@ -4,6 +4,54 @@
   <img src="./assets/banner.svg" width="100%" alt="Sujit Kumar Samal - Operations Leadership"/>
 </div>
 
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sujit-kumar-samal)
+[![Email](https://img.shields.io/badge/Email-Contact-16A34A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samalsuziet@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/samalsujit)
+
+</div>
+
+---
+
+<h2 align="center">01 / EXECUTIVE PROFILE</h2>
+
+### Operations Leadership meets Technology
+
+I am an operations professional with **10+ years of experience across retail and business operations**, currently working in Dark Store Operations at noon, Saudi Arabia.
+
+My focus is on connecting business operations with technology to create better visibility, stronger process controls and measurable operational improvements.
+
+I work across:
+
+- **Operations Management:** Dark store operations, retail execution and service performance.
+- **Inventory Intelligence:** Stock accuracy, adjustments, expiry and disposal monitoring.
+- **Process Excellence:** SOPs, process mapping, defect analysis and root cause analysis.
+- **Performance Analytics:** Operational KPIs, P95, productivity and SLA monitoring.
+- **Automation:** Google Apps Script, Python and automated reporting systems.
+
+### My approach
+
+> Understand the problem. Measure the gap. Build the solution. Monitor the result.
+
+---
+
+<h2 align="center">02 / CORE EXPERTISE</h2>
+
+<div align="center">
+
+| OPERATIONS | TECHNOLOGY | BUSINESS |
+|:---:|:---:|:---:|
+| Dark Store Management | Python | KPI Management |
+| Inventory Control | JavaScript | Process Improvement |
+| Workforce Planning | Google Apps Script | Root Cause Analysis |
+| SLA Monitoring | Google Sheets | Business Reporting |
+| Quality & FSQ | HTML / CSS | Productivity |
+
+</div>
+
+---
+
 
 <div align="center">
 
