@@ -12,7 +12,7 @@
 <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:samalsuziet@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Contact-0284C7?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-Contact-10B981?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://github.com/samalsujit">
 <img src="https://img.shields.io/badge/GITHUB-Portfolio-181717?style=for-the-badge&logo=github"/>
@@ -32,7 +32,7 @@ Jeddah, Saudi Arabia · Six Sigma Green Belt (SSGB) · Transferable Iqama
 
 I am an operations leader with **10+ years of experience managing large, multi-site service, retail, and dark store fulfillment operations** across Saudi Arabia and India — including full ownership of operational systems for a **250+ site, 6-city, 700+ person workforce**.
 
-Combining physical supply chain execution and **Six Sigma Green Belt** root-cause discipline with software development (**Python, Streamlit, Pandas, Plotly, SQLite, Google Apps Script, Power BI**), I build enterprise control towers, automated reporting pipelines, and data-driven dashboards that turn operational complexity into measurable SLA performance.
+Combining physical supply chain execution and **Six Sigma Green Belt** root-cause discipline with software development (**Python, Streamlit, TypeScript, Pandas, Plotly, SQLite, Google Apps Script, Power BI**), I build operational control dashboards, automated reporting pipelines, and RCA analytics tools that turn operational complexity into measurable SLA performance.
 
 > **My operating philosophy**
 >
@@ -85,20 +85,20 @@ Combining physical supply chain execution and **Six Sigma Green Belt** root-caus
 <h2 align="center">03 / THE OPERATIONS ENGINEERING LAB</h2>
 
 <p align="center">
-<i>Practical systems engineered for dark store fulfillment, inventory control, and multi-site operations.</i>
+<i>Three operational systems engineered for dark store fulfillment, inventory control, and defect root cause analysis.</i>
 </p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>01. EXPIRY INTELLIGENCE</h3>
+<h3>01. EXPIRY INTELLIGENCE · <code>PUBLIC</code></h3>
 
 <a href="https://github.com/samalsujit/expiry-dashboard">
-<strong>Expiry Removal &amp; Inventory Health Dashboard ↗</strong>
+<strong>Expiry Removal Dashboard ↗</strong>
 </a>
 
-Enterprise-style Dark Store dashboard monitoring expiry removal, inventory health, forecasting, exceptions, and KPI performance with role-based authentication and BigQuery-ready architecture.
+Enterprise Dark Store expiry removal &amp; inventory health control dashboard monitoring near-expiry stock, forecasting, exceptions, and KPI performance.
 
 <br/><br/>
 
@@ -111,13 +111,13 @@ Enterprise-style Dark Store dashboard monitoring expiry removal, inventory healt
 </td>
 <td width="50%" valign="top">
 
-<h3>02. INVENTORY CONTROL</h3>
+<h3>02. INVENTORY CONTROL · <code>PUBLIC</code></h3>
 
 <a href="https://github.com/samalsujit/INVENTORY-MANAGEMENT">
 <strong>Inventory Management System ↗</strong>
 </a>
 
-Operational web tool for real-time inventory monitoring, stock movements, adjustment audit logs, and store-level discrepancy governance.
+Operational inventory monitoring, stock adjustment tracking, and store-level discrepancy control web application built for floor-level visibility.
 
 <br/><br/>
 
@@ -131,67 +131,21 @@ Operational web tool for real-time inventory monitoring, stock movements, adjust
 </tr>
 
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-<h3>03. CONTROL TOWER &amp; RCA</h3>
+<h3>03. DEFECT &amp; RCA ANALYTICS · <code>PRIVATE REPOSITORY</code></h3>
 
-<strong>Dark Store Operations Control Tower</strong>
+<strong>West Defects &amp; RCA Dashboard (<code>west-defects-rca-dashboard</code>)</strong>
 
-Configuration-driven control tower tracking Picker Acceptance Time, SKU-level Item Picking Time, Packing Time, P95 Order Fulfillment, Weekly Business Reviews (WBR), and structured RCA drill-downs.
-
-<br/><br/>
-
-<code>Python</code> <code>Streamlit</code> <code>SQLite</code> <code>RCA</code>
+Operations analytics and Root Cause Analysis (RCA) platform for tracking customer complaints, store/supervisor/city/LM weekly defect trends, CCTV video &amp; image evidence verification, and FSQ repeat-quality monitoring.
 
 <br/><br/>
 
-<em>Sanitized open-source showcase in preparation.</em>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>04. CUSTOMER EXPERIENCE &amp; DEFECTS</h3>
-
-<strong>West Defects &amp; RCA Analytics (<code>west-defects-rca-dashboard</code>)</strong>
-
-Internal CX analytics initiative focused on complaint attribution, repeat-customer analysis, store-level defect trends, and root cause monitoring.
+<code>TypeScript</code> <code>Root Cause Analysis</code> <code>Customer Experience</code> <code>FSQ Governance</code>
 
 <br/><br/>
 
-<code>RCA</code> <code>FSQ / FIFO</code> <code>Analytics</code>
-
-<br/><br/>
-
-<em>Private repository · Internal enterprise deployment.</em>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>05. MIS AUTOMATION ENGINE</h3>
-
-<strong>Operations Reporting Automation Engine</strong>
-
-Automated ETL pipelines ingesting, cleaning, and aggregating daily MIS data across multiple fulfillment nodes—eliminating manual overhead and saving ~12 hrs/week at 100% on-time delivery.
-
-<br/><br/>
-
-<code>Python</code> <code>Google Apps Script</code> <code>Google Sheets</code>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>06. GEO-VERIFIED WORKFORCE</h3>
-
-<strong>Geo-Verified Workforce Tracking System</strong>
-
-Automated field verification routines via app integrations, raising operational data integrity and compliance from 82% to 99% across 250+ active sites.
-
-<br/><br/>
-
-<code>Process Automation</code> <code>Workforce Governance</code> <code>KPIs</code>
+<em>Private enterprise repository · Not publicly accessible due to internal operational data.</em>
 
 </td>
 </tr>
@@ -202,18 +156,19 @@ Automated field verification routines via app integrations, raising operational 
 <h2 align="center">04 / TECHNOLOGY &amp; ANALYTICS STACK</h2>
 
 <p align="center">
-<i>Tools used to build operational control towers, automated reporting pipelines, and BI dashboards.</i>
+<i>Tools used to build operational dashboards, RCA platforms, and automated reporting pipelines.</i>
 </p>
 
 <h3>Programming, Frameworks &amp; Databases</h3>
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
 </p>
 
@@ -307,13 +262,13 @@ Automated field verification routines via app integrations, raising operational 
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=samalsujit&show_icons=true&hide_border=true&bg_color=0D1726&title_color=0284C7&icon_color=0284C7&text_color=E2E8F0&rank_icon=github" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=samalsujit&show_icons=true&hide_border=true&bg_color=0D1726&title_color=10B981&icon_color=10B981&text_color=E2E8F0&rank_icon=github" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samalsujit&layout=compact&hide_border=true&bg_color=0D1726&title_color=0284C7&text_color=E2E8F0&langs_count=6" alt="Most Used Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samalsujit&layout=compact&hide_border=true&bg_color=0D1726&title_color=10B981&text_color=E2E8F0&langs_count=6" alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=samalsujit&hide_border=true&background=0D1726&ring=0284C7&fire=0284C7&currStreakLabel=0284C7&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub Contribution Streak"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=samalsujit&hide_border=true&background=0D1726&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub Contribution Streak"/>
 
 <br/><br/>
 
@@ -336,7 +291,7 @@ Automated field verification routines via app integrations, raising operational 
 - Dark store control towers &amp; WBR automation
 - Inventory health &amp; expiry forecasting
 - SKU-level picking &amp; P95 fulfillment analytics
-- FSQ / FIFO compliance &amp; accountability scoring
+- FSQ / FIFO compliance &amp; CCTV RCA verification
 - Multi-site SLA &amp; defect root cause systems
 
 </td>
@@ -345,10 +300,10 @@ Automated field verification routines via app integrations, raising operational 
 <h3>TECHNOLOGY DEVELOPMENT</h3>
 
 - Python + Streamlit enterprise control panels
+- TypeScript operational &amp; RCA analytics apps
 - BigQuery-ready operational data pipelines
 - Google Apps Script automated MIS engines
 - Power BI &amp; Tableau executive scorecards
-- Scalable workflow &amp; roster optimization
 
 </td>
 </tr>
@@ -367,7 +322,7 @@ Automated field verification routines via app integrations, raising operational 
 | VISIBILITY | Track Picker Acceptance, SKU Picking, Packing, and P95 in real time |
 | ROOT CAUSE | Fix systemic process gaps rather than treating surface symptoms |
 | AUTOMATION | Eliminate manual MIS overhead to free leadership for high-leverage work |
-| SCALABILITY | Engineer processor-driven systems that scale across 250+ sites |
+| SCALABILITY | Engineer systems that scale reliably across multi-site operations |
 
 </div>
 
@@ -386,7 +341,7 @@ Open to connecting with leaders across dark store fulfillment, supply chain, ope
 </a>
 
 <a href="mailto:samalsuziet@gmail.com">
-<img src="https://img.shields.io/badge/SEND_AN_EMAIL-0284C7?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/SEND_AN_EMAIL-10B981?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/samalsujit">
